@@ -15914,7 +15914,7 @@
 24	Giuliano	Giuliano	PROPN	NE	Case=Nom|Gender=Masc|Number=Sing	23	appos	_	NamedEntity=Yes
 25	Amato	Amato	PROPN	NE	Case=Nom|Gender=Masc|Number=Sing	24	flat	_	NamedEntity=Yes
 26-27	zur	_	_	_	_	_	_	_	_
-26	zu	zu	ADP	PTKZU	_	29	case	_	_
+26	zu	zu	ADP	APPR	_	29	case	_	_
 27	der	der	DET	ART	Case=Dat|Definite=Def|Gender=Fem|Number=Sing|PronType=Art	29	det	_	_
 28	weiteren	weit	ADJ	ADJA	Case=Dat|Degree=Cmp|Gender=Fem|Number=Sing	29	amod	_	_
 29	Kooperation	Kooperation	NOUN	NN	Case=Dat|Gender=Fem|Number=Sing	38	obl	_	_

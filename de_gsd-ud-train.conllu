@@ -97698,9 +97698,9 @@
 5	Tendenzen	Tendenz	NOUN	NN	Case=Gen|Gender=Fem|Number=Plur	3	nmod	_	_
 6	wie	wie	ADP	KOKOM	_	10	case	_	_
 7	die	der	DET	ART	Case=Nom|Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
-8	Ja	Ja	PROPN	NN	Case=Nom|Gender=Fem|Number=Sing	10	nmod	_	NamedEntity=Yes
+8	Ja	Ja	NOUN	NN	Case=Nom|Gender=Fem|Number=Sing	10	nmod	_	NamedEntity=Yes
 9	-	-	PUNCT	$(	_	8	punct	_	_
-10	Sage	Sage	PROPN	NN	Case=Nom|Gender=Fem|Number=Sing	3	nmod	_	NamedEntity=Yes
+10	Sage	Sage	NOUN	NN	Case=Nom|Gender=Fem|Number=Sing	3	nmod	_	NamedEntity=Yes
 11	-	-	PUNCT	$(	_	12	punct	_	_
 12	Tendenz	Tendenz	NOUN	NN	Case=Nom|Gender=Fem|Number=Sing	10	flat	_	SpaceAfter=No
 13	,	,	PUNCT	$,	_	15	punct	_	_
@@ -97712,7 +97712,7 @@
 19	oder	oder	CCONJ	KON	_	21	cc	_	_
 20	die	der	DET	ART	Case=Acc|Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
 21	Neigung	Neigung	NOUN	NN	Case=Acc|Gender=Fem|Number=Sing	10	conj	_	_
-22	zu	zu	ADP	PTKZU	_	27	case	_	_
+22	zu	zu	ADP	APPR	_	27	case	_	_
 23	extremen	extrem	ADJ	VVINF	Case=Dat|Degree=Pos|VerbForm=Inf	27	amod	_	_
 24	oder	oder	CCONJ	KON	_	25	cc	_	_
 25	zu	zu	ADP	APPR	_	23	conj	_	_
@@ -200522,7 +200522,7 @@
 10	für	für	ADP	APPR	_	12	case	_	_
 11	ihr	ihr	DET	PPOSAT	Case=Acc|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	12	det:poss	_	_
 12	Alter	Alter	NOUN	NN	Case=Acc|Gender=Neut|Number=Sing	13	nmod	_	_
-13	zu	zu	ADV	PTKZU	_	14	advmod	_	_
+13	zu	zu	ADV	PTKA	_	14	advmod	_	_
 14	reifen	reif	ADJ	ADJA	Degree=Pos|VerbForm=Inf	15	amod	_	_
 15	Formen	Form	NOUN	NN	Case=Nom|Gender=Fem|Number=Plur	6	conj	_	_
 16	ein	ein	DET	ART	Case=Acc|Definite=Ind|Gender=Neut|Number=Sing|NumType=Card|PronType=Art	17	det	_	_
